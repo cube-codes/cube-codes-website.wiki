@@ -3,32 +3,32 @@ Cube.Move(Face face): Dreht das Face f im Uhrzeigersinn um 90 Grad
 
 Hart verdrahtet werden zuerst die folgenden Permutationen und Umorientierungen definiert
 
-*face=F: 
+* face=F: 
 PCorner=(2,1,4,3,7,5,6,0)
 PEdge=(4,1,2,3,8,0,6,7,5,9,10,11)
 OCorner=(2,0,1,0,2,0,0,1)
 OEdge=(0,0,0,0,1,1,0,0,0,0,0,0)
-*face=R: 
+* face=R: 
 PCorner=(1,3,0,2,4,5,6,7)
 PEdge=(0,5,2,3,4,9,1,7,8,6,10,11)
 OCorner=(1,2,2,1,0,0,0,0)
 OEdge=(0,0,0,0,0,1,1,0,0,0,0,0)
-*face=U: 
+* face=U: 
 PCorner=(0,1,3,5,2,4,6,7)
 PEdge=(1,2,3,0,4,5,6,7,8,9,10,11)
 OCorner=(0,0,0,0,0,0,0,0)
 OEdge=(0,1,0,1,0,0,0,0,0,0,0,0)
-*face=B: 
+* face=B: 
 PCorner=(0,6,2,1,4,3,5,7)
 PEdge=(0,1,6,3,4,5,10,2,8,9,7,11)
 OCorner=(0,1,0,2,0,1,2,0)
 OEdge=(0,0,1,0,0,0,0,0,0,0,1,0)
-*face=L: 
+* face=L: 
 PCorner=(0,1,2,3,5,6,7,4)
 PEdge=(0,1,2,7,3,5,6,11,8,9,10,4)
 OCorner=(0,0,0,0,1,2,1,2)
 OEdge=(0,0,0,1,0,0,0,0,0,0,0,1)
-*face=D: 
+* face=D: 
 PCorner=(7,0,2,3,4,5,1,6)
 PEdge=(0,1,2,3,4,5,6,7,11,8,9,10)
 OCorner=(0,0,0,0,0,0,0,0)
