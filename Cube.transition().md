@@ -41,7 +41,7 @@ PermutationDerEcken=PCorner.inverse()*PermutationDerEcken
 OrientierungDerKanten=PEdge(OrientierungDerKanten)+OEdge
 OrientierungDerEcken=PCorner(OrientierungDerEcken)+OCorner
 
-In dieser Formel werden die folgenden Operationen der Klassen Permutation und Orientierung verwendet (ich kann gerne auch Quellcode schicken)
+In dieser Formel werden die folgenden Operationen der Klassen Permutation und Orientierung verwendet (siehe Java quellcode oder fragen)
 * Permutation(Liste) sortiert eine Liste gleicher Länge entsprechend um 
 * Permutation.inverse() die inverse Permutation (suche für jede Zahl auf welchem Platz sie ist, das ergibt eine neue Liste die die Zahlen 0....n enthält)
 * Permutation1*Permutation2 die Multiplikationen zweier Permutatione (Bei jeder Zahl 0...n erstmal sehen, auf welchen Platz es Permutation2 schickt, und dann Permutation1)
