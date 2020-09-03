@@ -17,28 +17,26 @@
  * * Wird mit App gesteuert
  * * Wird erkannt und mit Roboter gelöst
 
-// TECH DISCUSSIONS
-// Abolish "spec"?
-// Class cube vs. cubsstate
-// Less immutable	
-// class file subdivide, in particular Lukas vs. bookkeeping vs. Simon ;-)
-// location vs coordinate, and clean up coordinate, and better via matrix
-// 
-// NEXT STEP 
-// Version 1.0
-// Zugfolgen Lexikon
-// Lösungsalgorithmus schön implementieren, mit Orbit Representative
-// 
-// AUFGABEN FÜR ANDERE 
-// Mathe: BildStattFarbe orbits, Lösungsalgorithmus ---- NxNxN orbits, Lösungsalgorithmus
-//
-// Speed Benchmark
-//
-/////////////////////////////////
-// PERSONAL TODO:
-// 
-// Text-to-ColorCube für andere specs (durchnummerieren, spec vorher)
-// Shuffle by explosion
-// Orbit
-// Cass Inheretance, save code duplicity - Corner, Edge, Face
-// More n-dim features for unification - Corner, Edge, Face 
+ TECH DISCUSSIONS
+ * Abolish "spec"?
+ * Class cube vs. cubsstate
+ * Less immutable	
+ * class file subdivide, in particular Lukas vs. bookkeeping vs. Simon ;-)
+ * location vs coordinate, and clean up coordinate, and better via matrix
+ 
+ NEXT STEP 
+ * Version 1.0
+ * Zugfolgen Lexikon
+ * Lösungsalgorithmus schön implementieren, mit Orbit Representative
+ 
+ AUFGABEN FÜR ANDERE 
+ * Mathe: BildStattFarbe orbits, Lösungsalgorithmus ---- NxNxN orbits, Lösungsalgorithmus
+ * IT: Visualisierng (was?) Speed Benchmark
+ *.......................
+
+ SIMON TODO:
+ * Text-to-ColorCube für andere specs (durchnummerieren, spec vorher)
+ * Shuffle by explosion
+ * Orbit
+ * Cass Inheretance, save code duplicity - Corner, Edge, Face
+ * More n-dim features for unification - Corner, Edge, Face 
