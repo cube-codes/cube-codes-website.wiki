@@ -1,7 +1,3 @@
-////////////////////////////
- DISCUSSIONS
- API entwickeln? (VORSICHT!!)
-
  USECASES
  * Illustration (start mit gelöst, geshuffelt, geladen), UNTERRICHTSEINHEITEN  <------------------------
  * * Zuglexikon
@@ -13,9 +9,11 @@
  * * State laden und Lösungsweg verstehen (ggf mit Description)                  <-------------------
  * Programmieren in Konsole (welche/wie State Introspektion ist nötig?)
  * * Zuglexikon, beginnend mit Grundzügen ("Richte x in y rein (Ebene 1). Kippe Kante 2 (Ebene 2)") <----------------
+ * * DummyAPI (mit reduzierter ObjektOrientierung oder genausp) oder Interfaces oder...
  * Realer Würfel
  * * Wird mit App gesteuert
  * * Wird erkannt und mit Roboter gelöst
+
 
  TECH DISCUSSIONS
  * Abolish "spec"?
@@ -23,16 +21,20 @@
  * Less immutable	
  * class file subdivide, in particular Lukas vs. bookkeeping vs. Simon ;-)
  * location vs coordinate, and clean up coordinate, and better via matrix
+
  
  NEXT STEP 
  * Version 1.0
  * Zugfolgen Lexikon
+ * Usecases weiter
  * Lösungsalgorithmus schön implementieren, mit Orbit Representative
+
  
  AUFGABEN FÜR ANDERE 
  * Mathe: BildStattFarbe orbits, Lösungsalgorithmus ---- NxNxN orbits, Lösungsalgorithmus
  * IT: Visualisierng (was?) Speed Benchmark
  *.......................
+
 
  SIMON TODO:
  * Text-to-ColorCube für andere specs (durchnummerieren, spec vorher)
