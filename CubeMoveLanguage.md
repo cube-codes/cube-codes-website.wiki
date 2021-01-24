@@ -46,26 +46,29 @@ Writers should use optionals and shortcuts whereever possible following this pri
 ## Move
 
     // Move of a block with
-    // - ANGLE which defines the number of 90° turns (default=1)
-    // - DIRECTION which is either clockwise (nothing) or counterclockwise (prime) around the face (default=nothing)
-    move := block ANGLE=positive-integer? DIRECTION=prime?
-    move-sequence := move (whitespace move-sequence)*
+    // - ANGLE which defines the number of 90° turns clockwise around the face (default=1)
+    // - INVERTED which inverts the ANGLE when set (default=not-set)
+    move := block ANGLE=positive-integer? INVERTED=prime?
+    move-sequence := "" | move (whitespace move-sequence)*
 
 ## Structure
 
-    repeatable-unit = block | group | commutator | conjugate
-    repeated-unit := repeatable-unit positive-integer?="1" prime?=""
-    sequence := "" | repeated-unit | repeated-unit whitespace sequence
-    embedded-sequence = whitespace? sequence whitespace?
+    repeatable = block | group | conjugate | commutator
 
-    // simple grouping together
-    group = "(" embedded-sequence ")"
+    // Repetition of a repeatable with
+    // - ANGLE which defines the number of 90° turns clockwise around the face (default=1)
+    // - INVERTED which inverts the ANGLE when set (default=not-set)
+    repetition := repeatable ANGLE=positive-integer? INVERTED=prime?
+    sequence := "" | repetition (whitespace sequence)*
+
+    // Simple grouping together
+    group = "(" whitespace? sequence whitespace? ")"
 
     // [A:B] == A B A'
-    conjugate = "[" embedded-sequence ":" embedded-sequence "]"
+    conjugate = "[" whitespace? sequence whitespace? ":" whitespace? sequence whitespace? "]"
 
     // [A,B] == A B A' B'
-    commutator = "[" embedded-sequence "," embedded-sequence "]"
+    commutator = "[" whitespace? sequence whitespace? "," whitespace? sequence whitespace? "]"
 
 ## Program
 
