@@ -9,21 +9,26 @@
 
 ## Range
 
-    // amount of adjected slices [#1; #2] counted from the outmost slice
-    range := (positive-integer dash)?="1-" positive-integer?="2" (("f" | "r" | "u" | "b" | "l" | "d") | ("Fw" | "Rw" | "Uw" | "Bw" | "Lw" | "Dw"))
+    // Amount of adjected slices defined by
+    // - FACE
+    // - START slice index which is counted from the base face one-based (default=1)
+    // - slice COUNT (default=2)
+    range := (START=positive-integer dash)? COUNT=positive-integer? FACE=(("f" | "r" | "u" | "b" | "l" | "d") | ("Fw" | "Rw" | "Uw" | "Bw" | "Lw" | "Dw"))
 
 ## Shortcuts
 
-    // single slice: #-1 block
-    slice := positive-integer?="1" "F" | "R" | "U" | "B" | "L" | "D"
+    // Single slice (range with COUNT=1) defined by
+    // - FACE
+    // - START slice index which is counted from the base face one-based (default=1)
+    slice := start=positive-integer? ("F" | "R" | "U" | "B" | "L" | "D")
 
-    // single middle slice (angle-aligned to frontside faces) and nothing on even edge length cubes
+    // Single middle slice (range with START=(N+1)/2 and COUNT=N%2) with corresponding frontside face
     middle := "S" | "M" | "E"
 
-    // everything except outermost slices (angle-aligned to frontside faces): 2-(N-1) block
+    // Everything except outermost slices (range with START=2 and COUNT=N-2) with corresponding frontside face
     inlay := "s" | "m" | "e"
 
-    // everything: 1-N block (angle-aligned to frontside faces)
+    // Everything (range with start=1 and count=N) with corresponding frontside face
     rotation := "z" | "x" | "y"
 
     shortcuts := slice | middle | inlay | rotation
@@ -40,10 +45,11 @@ Writers should use optionals and shortcuts whereever possible following this pri
 
 ## Move
 
-    move := block positive-integer?="1" prime?=""
-    move-sequence := move | move whitespace move-sequence
-
-The prime acts like a minus sign.
+    // Move of a block with
+    // - ANGLE which defines the number of 90° turns (default=1)
+    // - DIRECTION which is either clockwise (nothing) or counterclockwise (prime) around the face (default=nothing)
+    move := block ANGLE=positive-integer? DIRECTION=prime?
+    move-sequence := move (whitespace move-sequence)*
 
 ## Structure
 
