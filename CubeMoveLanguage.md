@@ -49,7 +49,7 @@ Writers should use optionals and shortcuts whereever possible following this pri
     // - ANGLE which defines the number of 90° turns clockwise around the face (default=1)
     // - INVERTED which inverts the ANGLE when set (default=not-set)
     move := block ANGLE=positive-integer? INVERTED=prime?
-    move-sequence := "" | move (whitespace move-sequence)*
+    move-sequence := "" | whitespace? move (whitespace move-sequence)* whitespace?
 
 ## Structure
 
@@ -59,16 +59,16 @@ Writers should use optionals and shortcuts whereever possible following this pri
     // - ANGLE which defines the number of 90° turns clockwise around the face (default=1)
     // - INVERTED which inverts the ANGLE when set (default=not-set)
     repetition := repeatable ANGLE=positive-integer? INVERTED=prime?
-    sequence := "" | repetition (whitespace sequence)*
+    sequence := "" | whitespace? repetition (whitespace sequence)* whitespace?
 
     // Simple grouping together
-    group = "(" whitespace? sequence whitespace? ")"
+    group = "(" sequence ")"
 
     // [A:B] == A B A'
-    conjugate = "[" whitespace? sequence whitespace? ":" whitespace? sequence whitespace? "]"
+    conjugate = "[" sequence ":" sequence "]"
 
     // [A,B] == A B A' B'
-    commutator = "[" whitespace? sequence whitespace? "," whitespace? sequence whitespace? "]"
+    commutator = "[" sequence "," sequence "]"
 
 ## Program
 
