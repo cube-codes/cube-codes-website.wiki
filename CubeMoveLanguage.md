@@ -49,28 +49,21 @@ Writers should use optionals and shortcuts whereever possible following this pri
     // - ANGLE which defines the number of 90° turns clockwise around the face (default=1)
     // - INVERTED which inverts the ANGLE when set (default=not-set)
     move := block ANGLE=positive-integer? INVERTED=prime?
-    move-sequence := "" | whitespace? move (whitespace move-sequence)* whitespace?
+    move-sequence := whitespace? move? (whitespace move-sequence)* whitespace?
 
-## Structure
+## Repetition
 
-    repeatable = block | group | conjugate | commutator
-
-    // Repetition of a repeatable with
+    // Repetition of commands with
     // - ANGLE which defines the number of 90° turns clockwise around the face (default=1)
     // - INVERTED which inverts the ANGLE when set (default=not-set)
-    repetition := repeatable ANGLE=positive-integer? INVERTED=prime?
-    sequence := "" | whitespace? repetition (whitespace sequence)* whitespace?
+    repetition := (block | group | conjugate | commutator) ANGLE=positive-integer? INVERTED=prime?
+    repetition-sequence := whitespace? repetition? (whitespace repetition-sequence)* whitespace?
 
     // Simple grouping together
-    group = "(" sequence ")"
+    group = "(" repetition-sequence ")"
 
     // [A:B] == A B A'
-    conjugate = "[" sequence ":" sequence "]"
+    conjugate = "[" repetition-sequence ":" repetition-sequence "]"
 
     // [A,B] == A B A' B'
-    commutator = "[" sequence "," sequence "]"
-
-## Program
-
-    simple-program = move-sequence
-    complex-program = sequence
+    commutator = "[" repetition-sequence "," repetition-sequence "]"
