@@ -3,6 +3,7 @@
 ## Helpers
 
     positive-integer := [1-9][0-9]*
+    non-negative-integer := [0-9][0-9]*
     dash := "-"
     prime := "'"
     whitespace := (" " | "\t" | "\n" | "\r" | "_")+
@@ -13,7 +14,7 @@
     // - FACE
     // - START slice index which is counted from the base face one-based (default=1)
     // - slice COUNT (default=2)
-    range := (START=positive-integer dash)? COUNT=positive-integer? FACE=(("f" | "r" | "u" | "b" | "l" | "d") | ("Fw" | "Rw" | "Uw" | "Bw" | "Lw" | "Dw"))
+    range := (START=positive-integer dash)? COUNT=non-negative-integer? FACE=(("f" | "r" | "u" | "b" | "l" | "d") | ("Fw" | "Rw" | "Uw" | "Bw" | "Lw" | "Dw"))
 
 ## Shortcuts
 
@@ -48,7 +49,7 @@ Writers should use optionals and shortcuts whereever possible following this pri
     // Move of a block with
     // - ANGLE which defines the number of 90° turns clockwise around the face (default=1)
     // - INVERTED which inverts the ANGLE when set (default=not-set)
-    move := block ANGLE=positive-integer? INVERTED=prime?
+    move := block ANGLE=non-negative-integer? INVERTED=prime?
     move-sequence := whitespace? move? (whitespace move-sequence)* whitespace?
 
 ## Repetition
@@ -56,7 +57,7 @@ Writers should use optionals and shortcuts whereever possible following this pri
     // Repetition of commands with
     // - ANGLE which defines the number of 90° turns clockwise around the face (default=1)
     // - INVERTED which inverts the ANGLE when set (default=not-set)
-    repetition := (block | group | conjugate | commutator) ANGLE=positive-integer? INVERTED=prime?
+    repetition := (block | group | conjugate | commutator) ANGLE=non-negative-integer? INVERTED=prime?
     repetition-sequence := whitespace? repetition? (whitespace repetition-sequence)* whitespace?
 
     // Simple grouping together
