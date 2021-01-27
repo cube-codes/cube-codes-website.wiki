@@ -21,7 +21,7 @@
     // Single slice (range with COUNT=1) defined by
     // - FACE
     // - START slice index which is counted from the base face one-based (default=1)
-    slice := start=positive-integer? ("R" | "U" | "F" | "L" | "D" | "B")
+    slice := START=positive-integer? FACE=("R" | "U" | "F" | "L" | "D" | "B")
 
     // Single middle slice (range with START=(N+1)/2 and COUNT=N%2) with corresponding frontside face
     middle := "M" | "E" | "S"
