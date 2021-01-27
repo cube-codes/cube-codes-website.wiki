@@ -5,7 +5,7 @@
     positive-integer := [1-9][0-9]*
     dash := "-"
     prime := "'"
-    whitespace := ("_" | " " | "\t" | "\n" | "\r")+
+    whitespace := (" " | "\t" | "\n" | "\r" | "_")+
 
 ## Range
 
