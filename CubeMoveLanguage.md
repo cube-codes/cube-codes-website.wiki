@@ -39,11 +39,11 @@
     block := range | shortcuts
 
 Writers should use defaults and shortcuts whereever possible following this priority order:
-1. if all slices => rotation
-2. if single slice
+1. if single slice
    1. if middle => middle
    2. else => slice
-3. if all except outside => inlay
+2. if all except outside => inlay
+3. if all slices => rotation
 4. else => range
 
 ## Move
