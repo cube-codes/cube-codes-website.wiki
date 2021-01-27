@@ -38,7 +38,7 @@
 
     block := range | shortcuts
 
-Writers should use optionals and shortcuts whereever possible following this priority order:
+Writers should use defaults and shortcuts whereever possible following this priority order:
 1. rotation, inlay or if a single slice:
     1. middle
     2. slice
