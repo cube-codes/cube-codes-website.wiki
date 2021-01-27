@@ -14,23 +14,23 @@
     // - FACE
     // - START slice index which is counted from the base face one-based (default=1)
     // - slice COUNT (default=2)
-    range := (START=positive-integer dash)? COUNT=non-negative-integer? FACE=(("f" | "r" | "u" | "b" | "l" | "d") | ("Fw" | "Rw" | "Uw" | "Bw" | "Lw" | "Dw"))
+    range := (START=positive-integer dash)? COUNT=non-negative-integer? FACE=(("r" | "u" | "f" | "l" | "d" | "b") | ("Rw" | "Uw" | "Fw" | "Lw" | "Dw" | "Bw"))
 
 ## Shortcuts
 
     // Single slice (range with COUNT=1) defined by
     // - FACE
     // - START slice index which is counted from the base face one-based (default=1)
-    slice := start=positive-integer? ("F" | "R" | "U" | "B" | "L" | "D")
+    slice := start=positive-integer? ("R" | "U" | "F" | "L" | "D" | "B")
 
     // Single middle slice (range with START=(N+1)/2 and COUNT=N%2) with corresponding frontside face
-    middle := "S" | "M" | "E"
+    middle := "M" | "E" | "S"
 
     // Everything except outermost slices (range with START=2 and COUNT=N-2) with corresponding frontside face
-    inlay := "s" | "m" | "e"
+    inlay := "m" | "e" | "s"
 
     // Everything (range with start=1 and count=N) with corresponding frontside face
-    rotation := "z" | "x" | "y"
+    rotation := "x" | "y" | "z"
 
     shortcuts := slice | middle | inlay | rotation
 
