@@ -18,7 +18,7 @@
 
 ## Shortcuts
 
-    // Single slice (range with END=1) defined by
+    // Single slice (range with END=START) defined by
     // - FACE
     // - START slice index which is counted from the base face one-based (default=1)
     slice := START=positive-integer? FACE=("R" | "U" | "F" | "L" | "D" | "B")
