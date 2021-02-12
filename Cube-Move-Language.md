@@ -13,23 +13,23 @@
     // Amount of adjected slices defined by
     // - FACE
     // - START slice index which is counted from the base face one-based (default=1)
-    // - slice COUNT (default=2)
-    range := (START=positive-integer dash)? COUNT=non-negative-integer? FACE=(("r" | "u" | "f" | "l" | "d" | "b") | ("Rw" | "Uw" | "Fw" | "Lw" | "Dw" | "Bw"))
+    // - END slice (default=START slice + 1)
+    range := (START=positive-integer dash)? END=positive-integer? FACE=(("r" | "u" | "f" | "l" | "d" | "b") | ("Rw" | "Uw" | "Fw" | "Lw" | "Dw" | "Bw"))
 
 ## Shortcuts
 
-    // Single slice (range with COUNT=1) defined by
+    // Single slice (range with END=1) defined by
     // - FACE
     // - START slice index which is counted from the base face one-based (default=1)
     slice := START=positive-integer? FACE=("R" | "U" | "F" | "L" | "D" | "B")
 
-    // Single middle slice (range with START=(N+1)/2 and COUNT=N%2) with corresponding frontside face
+    // Single middle slice (range with START=(N+1)/2 and END=START) with corresponding frontside face ("M" and "E" backside)
     middle := "M" | "E" | "S"
 
-    // Everything except outermost slices (range with START=2 and COUNT=N-2) with corresponding frontside face
+    // Everything except outermost slices (range with START=2 and END=N-1) with corresponding frontside face ("m" and "e" backside)
     inlay := "m" | "e" | "s"
 
-    // Everything (range with start=1 and count=N) with corresponding frontside face
+    // Everything (range with START=1 and END=N) with corresponding frontside face
     rotation := "x" | "y" | "z"
 
     shortcuts := slice | middle | inlay | rotation
