@@ -1,16 +1,17 @@
 Das Projekt ist in Javascript geschrieben und läuft vollständig im Browser https://ide.cube.codes/app/, das Projekt wird in GitHub gehosted  https://github.com/cube-codes/. Es bietet zuallererst einen animierten Rubicks-Würfel, der mit der Maus in Perspektive bewegt werden kann.
-Es gibt Knöpfe für die Auführung von Zügen, das Zuräcksetzen auf den gelösten Würfen, das Mischen, auch das Mischen-durch-Zerlegen (wodurch i.d.R. die Lösbarkeit verloren geht, s.u.). Unten findet sich eine History, in der zurückgesprungen werden kann, um Zugfolgen analysieren zu können. Für den aktueller Zustand (inkl. History) kann über "share" ein Link generiert werden, der z.B. per Email verschickt werden kann und 30 Tage gültig ist. Alternativ kann der aktuelle Zustand auch in einer eigenen Weblocation dauerhaft hinterlegt und zugänglich gemacht werden (z.B. in diesem Wiki)
+Es gibt Knöpfe für die Auführung von Zügen, das Zuräcksetzen auf den gelösten Würfen, das Mischen, auch das Mischen-durch-Zerlegen (wodurch i.d.R. die Lösbarkeit verloren geht, s.u.). Unten findet sich eine History, in der zurückgesprungen werden kann, um Zugfolgen analysieren zu können. Der aktuelle Zustand (inkl. History etc) kann als JSON exportiert werden, der dann entweder als 30 Tage gültiger Link z.B. per Email verschickt werden kann, oder in einer eigenen Weblocation dauerhaft hinterlegt und zugänglich gemacht werden, wie unten:
 
 ![CubeCodes1](https://user-images.githubusercontent.com/56647417/113137760-3c6aa780-9225-11eb-9bc4-c852bb91735d.png)
 https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/cube-codes-website/files/6236242/FirstScreenshot.txt
 
-Des weiteren gibt es ein Scriptfenster, in dem in Javascript Zugriff auf alle internen Funktionen besteht. Dadurch ist die Entwicklung der Funktionen von der Verfügbarkeit von Knöpfen in der UI losgekoppelt, vor allem aber bietet sich die Möglichkeit, Entwicklung von Algorithmen im Schuleinsatz. Es können auch Funktionen definiert werden etc. Aktuell speichern wir den Code mit Share oder als Text, aber demnächst sollen abgespreicherte Codeteile mit "include" eingebunden werden. Damit könne Bibliotheken von Funktionen oder auch nur "Verschönerungen" des Codes für den Schuleinsatz aufgebaut werden.
+Des weiteren gibt rechts es ein Scriptfenster, in dem in der nativen Sprache Javascript Zugriff auf alle Objekte und Funktionen besteht. Damit bietet sich im fortgeschrittenen Schuleinsatz mit Schwerpunkt Programmierung die Möglichkeit, Algorithmen und Analyse Tools zu programmieren. Außerdem ist die Entwicklung der Funktionen von der Verfügbarkeit von Knöpfen in der UI losgekoppelt. Es können dort auch eigene Funktionen definiert werden und demnächst auch als abgespreicherte Codeteile mit "include" eingebunden werden. Damit könne Bibliotheken von Funktionen oder zur Verschönerungen/Vereinfachung des Codes für den Schuleinsatz aufgebaut werden.
+
 Insgesamt gibt es aktuelle z.B. folgende Möglichkeiten:
 
-* Eingeben von Zügen in verschiedenen Formaten, vor allem als Strings im WCA Standard Format, damit kann ein Zuglexikon angelegt werden.
+* Eingeben von Zügen in verschiedenen Formaten, vor allem als Strings im [WCA Standard Züge](https://www.worldcubeassociation.org/regulations/translations/german/#article-12-notation), damit kann im Schuleinsatz ein Lexikon von häufig auftretenden Zugfolgen und Strategien angelegt werden. Beispielsweise der folgende Zug zum lösen der dritten Ebene
 
-SCREENSHOT
-LINK irgendein krasser Zug
+![ZugClaudia](https://user-images.githubusercontent.com/56647417/113139793-dc293500-9227-11eb-8d51-9551ee51595a.png)
+https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/cube-codes-website/files/6236315/ZugClaudia.txt
 
 * Eingaben oder Ausgeben vom Würfel-Zustand als Text, damit z.B. Beispielsituationen eingegeben werden können.
 
