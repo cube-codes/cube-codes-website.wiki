@@ -1,4 +1,6 @@
-Das Projekt ist in Javascript geschrieben und läuft vollständig im Browser https://ide.cube.codes/app/, das Projekt wird in GitHub gehosted  https://github.com/cube-codes/. Es bietet zuallererst einen animierten Rubicks-Würfel, der mit der Maus in Perspektive bewegt werden kann.
+Cube Codes stellt einen digitalen Rubicks Cube zum Einsatz im Schulunterricht zur Verfügung. Es ist in Javascript geschrieben und läuft vollständig im Browser https://ide.cube.codes/app/, das Projekt wird in GitHub gehosted  https://github.com/cube-codes/. Das Projekt wird aktuelle entwickelt von der TH Rosenheim und der Städtischen Realschule für Mädchen Rosenheim, Initiatoren sind Lukas, Simon und Wolfgang Lentner. Kontakt simon.lentner@uni-hamburg.de
+
+Es bietet zuallererst einen animierten Rubicks-Würfel, der mit der Maus in Perspektive bewegt werden kann.
 Es gibt Knöpfe für die Auführung von Zügen, das Zuräcksetzen auf den gelösten Würfen, das Mischen, auch das Mischen-durch-Zerlegen (wodurch i.d.R. die Lösbarkeit verloren geht, s.u.). Unten findet sich eine History, in der zurückgesprungen werden kann, um Zugfolgen analysieren zu können. Der aktuelle Zustand (inkl. History etc) kann als JSON exportiert werden, der dann entweder als 30 Tage gültiger Link z.B. per Email verschickt werden kann, oder in einer eigenen Weblocation dauerhaft hinterlegt und zugänglich gemacht werden, wie unten:
 
 ![CubeCodes1](https://user-images.githubusercontent.com/56647417/113137760-3c6aa780-9225-11eb-9bc4-c852bb91735d.png)
