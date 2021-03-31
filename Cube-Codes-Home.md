@@ -28,7 +28,8 @@ https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/c
 
 * **Programmieren von Algorithmen:** Im folgenden wurde ein vollständiger Lösungsalgorithmus mit verschiedenen Schritten im Scriptfenster implementiert. Diese Möglichkeiten eigenen sich zum fortgeschrittenen Schuleinsatz in einem Projekt zum Thema Programmierung.
 
-
+![MRSAlgorithmus](https://user-images.githubusercontent.com/56647417/113184650-bca90100-9255-11eb-9e3d-5a58d3cd74f3.png)
+https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/cube-codes-website/files/6238285/MRSAlgorithmus.txt
 
 
 * **Permutationen:** In der mathematischen Behandlung des Rubicks Würfels werden Zustände als Permutationen und Drehzahlen codiert. Damit konnte z.B. geklärt werden, welche Würfelzustände durch Züge überhaupt lösbar sind (etwa wenn der Würfel zerlegt und falsch wieder zusammengebaut wurde). Diese Möglichkeiten eigenen sich zum fortgeschrittenen Schuleinsatz in einem Projekt zum Thema Permutationen. 
