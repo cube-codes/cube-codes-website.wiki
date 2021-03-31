@@ -17,6 +17,8 @@ https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/c
 
 Weitere Beispiele, hier für den 4x4x4 Würfel:
 
+![MoreMoves](https://user-images.githubusercontent.com/56647417/113145633-f286bf00-922e-11eb-8fa5-771045bb45c3.png)
+https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/cube-codes-website/files/6236582/MoreMoves.txt
 
 
 * **Eingabe oder Ausgabe** vom Würfel-Zustand als Text: Damit können z.B. Beispiel-Situationen oder der Zustand eines realen Würfels eingegeben werden. 
