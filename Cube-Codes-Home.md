@@ -10,33 +10,30 @@ Des weiteren gibt rechts es ein Scriptfenster, in dem in der nativen Sprache Jav
 
 Insgesamt gibt es aktuelle z.B. folgende Möglichkeiten:
 
-* Eingeben von Zügen in verschiedenen Formaten, vor allem als Strings im [WCA Standard Züge](https://www.worldcubeassociation.org/regulations/translations/german/#article-12-notation), damit kann im Schuleinsatz ein Lexikon von häufig auftretenden Zugfolgen und Strategien angelegt werden. Beispielsweise der folgende Zug zum lösen der dritten Ebene
+* **Eingeben von Zügen** in verschiedenen Formaten, vor allem als Strings im [WCA Standard Züge](https://www.worldcubeassociation.org/regulations/translations/german/#article-12-notation), damit kann im Schuleinsatz ein Lexikon von häufig auftretenden Zugfolgen und Strategien angelegt werden. Beispielsweise der folgende Zug zum lösen der dritten Ebene
 
 ![ZugClaudia](https://user-images.githubusercontent.com/56647417/113139793-dc293500-9227-11eb-8d51-9551ee51595a.png)
 https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/cube-codes-website/files/6236315/ZugClaudia.txt
 
-* Eingaben oder Ausgeben vom Würfel-Zustand als Text, damit z.B. Beispielsituationen eingegeben werden können.
-
-SCREENSHOT
-LINK irgendein interessanter Zustand, z.B.
-
-* Programmieren von Algorithmen
-
-SCREENSHOT
-LINK zu dem fertigen Programm für erste Ebene
-
-* Permutationen
-
-............
+Weitere Beispiele, hier für den 4x4x4 Würfel:
 
 
-Version 1. TODOs für Version 2:
-* Kleineres wie Include und Farben
-* Graphisches wie andere Knöpfe, y-Knopf, Bessere Grafik mit Lichtquellen Material
-* Dokumentation
-* Fähigkeit zum Ändern und Deployement (aktuelle macht das immer Lukas Lentner)
-* Anbindung des Modells an eine Standard Math Library mit Permutationen
-*
+
+* **Eingabe oder Ausgabe** vom Würfel-Zustand als Text: Damit können z.B. Beispiel-Situationen oder der Zustand eines realen Würfels eingegeben werden. 
+
+![ExportImport](https://user-images.githubusercontent.com/56647417/113142580-560eed80-922b-11eb-8d08-0ed05414d19e.png)
+https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/cube-codes-website/files/6236446/ExportImport.txt
+
+* **Programmieren von Algorithmen:** Im folgenden wurde ein vollständiger Lösungsalgorithmus mit verschiedenen Schritten im Scriptfenster implementiert. Diese Möglichkeiten eigenen sich zum fortgeschrittenen Schuleinsatz in einem Projekt zum Thema Programmierung.
+
+
+
+
+* **Permutationen:** In der mathematischen Behandlung des Rubicks Würfels werden Zustände als Permutationen und Drehzahlen codiert. Damit konnte z.B. geklärt werden, welche Würfelzustände durch Züge überhaupt lösbar sind (etwa wenn der Würfel zerlegt und falsch wieder zusammengebaut wurde). Diese Möglichkeiten eigenen sich zum fortgeschrittenen Schuleinsatz in einem Projekt zum Thema Permutationen. 
+
+![Permutations](https://user-images.githubusercontent.com/56647417/113144626-bd2da180-922d-11eb-981a-a5270398b5a6.png)
+https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/cube-codes-website/files/6236527/Permutations.txt
+
 
 
 
