@@ -1,7 +1,7 @@
 Das Projekt ist in Javascript geschrieben und läuft vollständig im Browser https://ide.cube.codes/app/, das Projekt wird in GitHub gehosted  https://github.com/cube-codes/. Es bietet zuallererst einen animierten Rubicks-Würfel, der mit der Maus in Perspektive bewegt werden kann.
 Es gibt Knöpfe für die Auführung von Zügen, das Zuräcksetzen auf den gelösten Würfen, das Mischen, auch das Mischen-durch-Zerlegen (wodurch i.d.R. die Lösbarkeit verloren geht, s.u.). Unten findet sich eine History, in der zurückgesprungen werden kann, um Zugfolgen analysieren zu können. Für den aktueller Zustand (inkl. History) kann über "share" ein Link generiert werden, der z.B. per Email verschickt werden kann und 30 Tage gültig ist. Alternativ kann der aktuelle Zustand auch in einer eigenen Weblocation dauerhaft hinterlegt und zugänglich gemacht werden (z.B. in diesem Wiki)
 
-[[Datei:https://user-images.githubusercontent.com/56647417/113137308-af275300-9224-11eb-8210-826804725736.png]]
+[[Media:https://user-images.githubusercontent.com/56647417/113137308-af275300-9224-11eb-8210-826804725736.png]]
 
 
 
