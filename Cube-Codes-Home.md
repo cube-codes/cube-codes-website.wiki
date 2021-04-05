@@ -6,7 +6,7 @@ Es gibt Knöpfe für die Auführung von Zügen, das Zurücksetzen auf den gelös
 ![CubeCodes1](https://user-images.githubusercontent.com/56647417/113137760-3c6aa780-9225-11eb-9bc4-c852bb91735d.png)
 https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/cube-codes-website/files/6236242/FirstScreenshot.txt
 
-Des weiteren gibt rechts es ein Scriptfenster, in dem in der nativen Sprache Javascript Zugriff auf alle Objekte und Funktionen besteht. Damit bietet sich im fortgeschrittenen Schuleinsatz mit Schwerpunkt Programmierung die Möglichkeit, Algorithmen und Analyse Tools zu programmieren. Außerdem ist die Entwicklung der Funktionen von der Verfügbarkeit von Knöpfen in der UI losgekoppelt. Es können dort auch eigene Funktionen definiert werden und demnächst auch als abgespreicherte Codeteile mit "include" eingebunden werden. Damit könne Bibliotheken von Funktionen oder zur Verschönerungen/Vereinfachung des Codes für den Schuleinsatz aufgebaut werden.
+Des weiteren gibt rechts es ein Scriptfenster, in dem in der nativen Sprache Javascript Zugriff auf alle Objekte und Funktionen besteht. Damit bietet sich im fortgeschrittenen Schuleinsatz mit Schwerpunkt Programmierung die Möglichkeit, Algorithmen und Analyse Tools zu programmieren. Außerdem ist die Entwicklung der Funktionen von der Verfügbarkeit von Knöpfen in der UI losgekoppelt. Es können dort auch eigene Funktionen definiert werden und sogar als externe abgespreicherte Codeteile eingebunden werden. Damit könne Bibliotheken von Funktionen oder zur Verschönerungen/Vereinfachung des Codes für den Schuleinsatz aufgebaut werden.
 
 Insgesamt gibt es aktuelle z.B. folgende Möglichkeiten:
 
