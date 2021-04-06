@@ -39,7 +39,6 @@ https://ide.cube.codes/app/?init=loadFromUrl&url=https://share-repository.cube.c
 * **Permutationen:** In der mathematischen Behandlung des Rubicks Würfels werden Zustände als Permutationen und Drehzahlen codiert. Damit konnte z.B. geklärt werden, welche Würfelzustände durch Züge überhaupt lösbar sind (etwa wenn der Würfel zerlegt und falsch wieder zusammengebaut wurde). Diese Möglichkeiten eigenen sich zum fortgeschrittenen Schuleinsatz in einem Projekt zum Thema Permutationen. 
 
 ![CubeCodes1](http://www.math.uni-hamburg.de/home/lentner/Rubik/Beispiele/Permutations.png)
-https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/cube-codes-website/files/6238229/Permutations.txt
 
 https://ide.cube.codes/app/?init=loadFromUrl&url=https://share-repository.cube.codes/v1/appStates/a452e144-553d-4531-beee-89fad36808dd
 
