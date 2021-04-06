@@ -4,7 +4,9 @@ Das Programm ist in Javascript geschrieben und läuft vollständig im Browser ht
 Es gibt Knöpfe für die Auführung von Zügen, das Zurücksetzen auf den gelösten Würfen, das Mischen, auch das Mischen-durch-Zerlegen (wodurch i.d.R. die Lösbarkeit verloren geht, s.u.). Unten findet sich eine History, in der zurückgesprungen werden kann, um Zugfolgen analysieren zu können. Der aktuelle Zustand (inkl. History etc) kann als JSON exportiert werden, der dann entweder als 30 Tage gültiger Link z.B. per Email verschickt werden kann, oder in einer eigenen Weblocation dauerhaft hinterlegt und zugänglich gemacht werden, wie unten:
 
 ![CubeCodes1](http://www.math.uni-hamburg.de/home/lentner/Rubik/Beispiele/FirstScreenshot.png)
+https://ide.cube.codes/app/?init=loadFromUrl&url=https://www.math.uni-hamburg.de/home/lentner/Rubik/Beispiele/FirstScreenshot.json
 
+https://ide.cube.codes/app/?init=loadFromUrl&url=https://share-repository.cube.codes/v1/appStates/457ddbc7-cb1f-4fc8-ab8c-0898cdc55581
 
 Des weiteren gibt rechts es ein Scriptfenster, in dem in der nativen Sprache Javascript Zugriff auf alle Objekte und Funktionen besteht. Damit bietet sich im fortgeschrittenen Schuleinsatz mit Schwerpunkt Programmierung die Möglichkeit, Algorithmen und Analyse Tools zu programmieren. Außerdem ist die Entwicklung der Funktionen von der Verfügbarkeit von Knöpfen in der UI losgekoppelt. Es können dort auch eigene Funktionen definiert werden und sogar als externe abgespreicherte Codeteile eingebunden werden. Damit könne Bibliotheken von Funktionen oder zur Verschönerungen/Vereinfachung des Codes für den Schuleinsatz aufgebaut werden.
 
