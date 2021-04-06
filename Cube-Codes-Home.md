@@ -16,27 +16,32 @@ Insgesamt gibt es aktuelle z.B. folgende Möglichkeiten:
 
 ![CubeCodes1](http://www.math.uni-hamburg.de/home/lentner/Rubik/Beispiele/ZugClaudia.png)
 
+https://ide.cube.codes/app/?init=loadFromUrl&url=https://share-repository.cube.codes/v1/appStates/ec5a142c-a6af-4f62-b4ce-52f4b2982b54
+
 Weitere Beispiele, hier für den 4x4x4 Würfel:
 
 ![CubeCodes1](http://www.math.uni-hamburg.de/home/lentner/Rubik/Beispiele/MoreMoves.png)
-https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/cube-codes-website/files/6236582/MoreMoves.txt
 
+https://ide.cube.codes/app/?init=loadFromUrl&url=https://share-repository.cube.codes/v1/appStates/52683d06-751f-47e5-9c1f-48c72227d498
 
 * **Eingabe oder Ausgabe** vom Würfel-Zustand als Text: Damit können z.B. Beispiel-Situationen oder der Zustand eines realen Würfels eingegeben werden. 
 
 ![CubeCodes1](http://www.math.uni-hamburg.de/home/lentner/Rubik/Beispiele/ExportImport.png)
 
+https://ide.cube.codes/app/?init=loadFromUrl&url=https://share-repository.cube.codes/v1/appStates/50e12589-8848-401a-9943-15e6e2b15ae0
+
 * **Programmieren von Algorithmen:** Im folgenden wurde ein vollständiger Lösungsalgorithmus mit verschiedenen Schritten im Scriptfenster implementiert. Diese Möglichkeiten eigenen sich zum fortgeschrittenen Schuleinsatz in einem Projekt zum Thema Programmierung.
 
 ![CubeCodes1](http://www.math.uni-hamburg.de/home/lentner/Rubik/Beispiele/MRSAlgorithmus.png)
-https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/cube-codes-website/files/6257825/MRSAlgorithmus.txt
+
+https://ide.cube.codes/app/?init=loadFromUrl&url=https://share-repository.cube.codes/v1/appStates/3b3cd7e4-eac3-4309-85ac-ed4b10a983be
 
 * **Permutationen:** In der mathematischen Behandlung des Rubicks Würfels werden Zustände als Permutationen und Drehzahlen codiert. Damit konnte z.B. geklärt werden, welche Würfelzustände durch Züge überhaupt lösbar sind (etwa wenn der Würfel zerlegt und falsch wieder zusammengebaut wurde). Diese Möglichkeiten eigenen sich zum fortgeschrittenen Schuleinsatz in einem Projekt zum Thema Permutationen. 
 
 ![CubeCodes1](http://www.math.uni-hamburg.de/home/lentner/Rubik/Beispiele/Permutations.png)
 https://ide.cube.codes/app/?init=loadFromUrl&url=https://github.com/cube-codes/cube-codes-website/files/6238229/Permutations.txt
 
-
+https://ide.cube.codes/app/?init=loadFromUrl&url=https://share-repository.cube.codes/v1/appStates/a452e144-553d-4531-beee-89fad36808dd
 
 
 
