@@ -34,7 +34,7 @@ https://ide.cube.codes/app/?init=loadFromUrl&url=https://share-repository.cube.c
 
 ![CubeCodes1](http://www.math.uni-hamburg.de/home/lentner/Rubik/Beispiele/MRSAlgorithmus.png)
 
-https://ide.cube.codes/app/?init=loadFromUrl&url=https://share-repository.cube.codes/v1/appStates/3b3cd7e4-eac3-4309-85ac-ed4b10a983be
+https://ide.cube.codes/app/?init=loadFromUrl&url=https://mint.lentner.net/images/a/ad/Mrsneu.json
 
 * **Permutationen:** In der mathematischen Behandlung des Rubicks Würfels werden Zustände als Permutationen und Drehzahlen codiert. Damit konnte z.B. geklärt werden, welche Würfelzustände durch Züge überhaupt lösbar sind (etwa wenn der Würfel zerlegt und falsch wieder zusammengebaut wurde). Diese Möglichkeiten eigenen sich zum fortgeschrittenen Schuleinsatz in einem Projekt zum Thema Permutationen. 
 
