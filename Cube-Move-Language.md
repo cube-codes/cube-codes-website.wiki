@@ -65,8 +65,8 @@ Writers should use defaults and shortcuts whereever possible following this prio
     // Simple grouping together
     group = "(" repetition-sequence ")"
 
-    // [A:B] == A B A'
-    conjugate = "[" repetition-sequence ":" repetition-sequence "]"
+    // [A.B] == A' B A
+    conjugate = "[" repetition-sequence "." repetition-sequence "]"
 
-    // [A,B] == A B A' B'
+    // [A,B] == B' A' B A
     commutator = "[" repetition-sequence "," repetition-sequence "]"
