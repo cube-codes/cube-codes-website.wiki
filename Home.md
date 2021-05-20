@@ -9,7 +9,7 @@ Das Projekt wird als OpenSource Software (GPL) community-getrieben entwickelt. A
 * Universität Hamburg (Prof. Simon Lentner)
 * Städtischen Realschule für Mädchen Rosenheim (Wolfgang Lentner)
 
-Initiatoren sind Lukas Lentner, Prof. Simon Lentner und Wolfgang Lentner.
+Initiiert wurde das Projekt von Lukas Lentner, Prof. Simon Lentner und Wolfgang Lentner.
 
 ### Kontakt
 
